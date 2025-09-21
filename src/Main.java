@@ -16,6 +16,7 @@ public class Main {
 
         Car sc=SimpleCarFactory.create("sport");
         sc.drive();
+
         Car rc=SimpleCarFactory.create("offroad");
         rc.drive();
     }
